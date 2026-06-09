@@ -1,0 +1,96 @@
+.results {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 28px;
+}
+
+.results-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1e293b;
+  margin: 0 0 20px 0;
+  padding-bottom: 16px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.results-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.result-card {
+  border-radius: 10px;
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.result-card.wide {
+  grid-column: 1 / -1;
+}
+
+.result-card.positive {
+  background: #f0fdf4;
+  border: 1px solid #bbf7d0;
+}
+
+.result-card.negative {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+}
+
+.result-card.neutral {
+  background: #f1f5f9;
+  border: 1px solid #e2e8f0;
+}
+
+.result-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #64748b;
+}
+
+.result-value {
+  font-size: 1.9rem;
+  font-weight: 700;
+  line-height: 1.15;
+  color: #1e293b;
+}
+
+.result-card.positive .result-value {
+  color: #15803d;
+}
+
+.result-card.negative .result-value {
+  color: #b91c1c;
+}
+
+.result-unit {
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.result-na {
+  font-size: 1.4rem;
+  color: #94a3b8;
+}
+
+.result-sub {
+  font-size: 0.8rem;
+  color: #94a3b8;
+  margin-top: 2px;
+}
+
+@media (max-width: 480px) {
+  .results-grid {
+    grid-template-columns: 1fr;
+  }
+  .result-card.wide {
+    grid-column: 1;
+  }
+}
