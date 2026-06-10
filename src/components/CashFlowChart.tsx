@@ -18,12 +18,12 @@ interface Props {
 
 function formatAxisValue(value: number): string {
   if (Math.abs(value) >= 1_000_000) {
-    return `$${(value / 1_000_000).toFixed(1)}M`;
+    return `₹${(value / 1_000_000).toFixed(1)}M`;
   }
   if (Math.abs(value) >= 1_000) {
-    return `$${(value / 1_000).toFixed(0)}K`;
+    return `₹${(value / 1_000).toFixed(0)}K`;
   }
-  return `$${value}`;
+  return `₹${value}`;
 }
 
 interface TooltipPayload {
@@ -43,7 +43,7 @@ function CustomTooltip({ active, payload, label }: CustomTooltipProps) {
     <div className="chart-tooltip">
       <p className="tooltip-month">Month {label}</p>
       <p className={`tooltip-value ${value >= 0 ? 'positive' : 'negative'}`}>
-        {value < 0 ? '-' : '+'}$
+        {value < 0 ? '-' : '+'}₹
         {Math.abs(value).toLocaleString('en-US')}
       </p>
     </div>

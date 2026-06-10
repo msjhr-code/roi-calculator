@@ -27,7 +27,7 @@ export function InputForm({ values, onChange }: Props) {
       <div className="form-group">
         <label htmlFor="initialInvestment">Initial Investment</label>
         <div className="input-wrapper">
-          <span className="input-prefix">$</span>
+          <span className="input-prefix">₹</span>
           <input
             id="initialInvestment"
             type="number"
@@ -42,7 +42,7 @@ export function InputForm({ values, onChange }: Props) {
       <div className="form-group">
         <label htmlFor="monthlyRevenue">Monthly Revenue</label>
         <div className="input-wrapper">
-          <span className="input-prefix">$</span>
+          <span className="input-prefix">₹</span>
           <input
             id="monthlyRevenue"
             type="number"
@@ -57,7 +57,7 @@ export function InputForm({ values, onChange }: Props) {
       <div className="form-group">
         <label htmlFor="monthlyCosts">Monthly Costs</label>
         <div className="input-wrapper">
-          <span className="input-prefix">$</span>
+          <span className="input-prefix">₹</span>
           <input
             id="monthlyCosts"
             type="number"
@@ -89,7 +89,7 @@ export function InputForm({ values, onChange }: Props) {
               : 'negative'
           }
         >
-          ${(values.monthlyRevenue - values.monthlyCosts).toLocaleString(
+          ₹{(values.monthlyRevenue - values.monthlyCosts).toLocaleString(
             'en-US'
           )}
           /mo
